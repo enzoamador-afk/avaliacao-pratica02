@@ -1,0 +1,171 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+body{
+
+}
+
+header{
+    background-color: rgb(141, 0, 68);
+    justify-content: space-between;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    padding-right: 70px;
+    padding-left: 70px;
+}
+
+#logo{
+    color: white;
+    font-size: 15px;
+}
+
+#links{
+    
+}
+
+.link{  
+    color: white;
+    margin: 10px;
+    border-radius: 10px;
+}
+
+:hover.link{
+    border: 7px solid rgb(96, 0, 46);
+    background-color: rgb(96, 0, 46);
+}
+
+main{
+    background-color: rgb(255, 239, 215);
+    padding-bottom: 50px;
+}
+
+#sectionPrincipal{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+h1{
+    color: rgb(141, 0, 68);
+    margin-top: 50px;
+    margin-bottom: 15px;
+}
+
+
+#btnEncomenda{
+    color: white;
+    background-color: rgb(141, 0, 68);
+    border: 0px;
+    height: 30px;
+    width: 140px;
+    border-radius: 10px;
+    margin-top: 20px;
+}
+
+#sectionCardapio{
+
+}
+
+#h2Cardapio{
+    color: rgb(141, 0, 68);
+    margin: 25px;
+    margin-left: 174px;
+}
+
+#divPrincipal{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+}
+
+.divzinhas{
+    background-color: rgba(230, 85, 155, 0.689);
+    height: 150px;
+    width:275px;
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    border-radius: 10px;
+}
+
+:hover.divzinhas{
+    border: 2px solid rgb(141, 0, 68);
+}
+
+.sabor{
+    margin: 20px;
+    margin-bottom: 10px;
+    font-size: 20px;
+}
+
+.descricao{
+    margin: 20px;
+    margin-top: 0px;
+    font-size: 13px;
+}
+
+.valor{
+    margin: 20px;
+    margin-top: 0px;
+    color: rgb(141, 0, 68);
+    margin-right: 50px;
+}
+
+#h2Encomenda{
+    color: rgb(141, 0, 68);
+    margin: 30px;
+    margin-bottom: 50px;
+    margin-left: 174px;
+}
+
+#divEncomenda{
+    border: 2px solid rgb(141, 0, 68);
+    border-radius: 10px;
+    background-color: white;
+    margin-left: 174px;
+    margin-right: 700px;
+    height: 220px;
+}
+
+#pEncomenda{
+    font-size: 13px;
+    margin: 17px;
+}
+
+.label{
+    margin-left: 20px;
+}
+
+.input{
+    margin-left: 20px;
+}
+
+#btnEnviar{
+    color: white;
+    background-color: rgb(141, 0, 68);
+    border: 0px;
+    height: 30px;
+    width: 140px;
+    border-radius: 10px;
+    margin-left: 20px;
+}
+
+footer{
+    background-color: rgb(141, 0, 68);
+    justify-content: space-between;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    padding-right: 70px;
+    padding-left: 70px;
+}
+
+.itensFooter{
+    color: white;
+}
